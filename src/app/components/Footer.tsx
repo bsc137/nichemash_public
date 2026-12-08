@@ -1,11 +1,6 @@
 import logo from 'figma:asset/658594034cd3ca880dfbfa3440fc783bd9ab3774.png';
 
 export function Footer() {
-  const handleScroll = (id: string) => {
-    const element = document.getElementById(id);
-    element?.scrollIntoView({ behavior: 'smooth' });
-  };
-
   return (
     <footer className="bg-gray-900 text-white py-12">
       <div className="container mx-auto px-6">
@@ -26,24 +21,18 @@ export function Footer() {
           <div>
             <h3 className="font-bold text-lg mb-4">Quick Links</h3>
             <nav className="space-y-2">
-              <button 
-                onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-                className="block text-gray-400 hover:text-white transition-colors"
-              >
+              <a href="/" className="block text-gray-400 hover:text-white transition-colors">
                 Home
-              </button>
-              <button 
-                onClick={() => handleScroll('platforms')}
-                className="block text-gray-400 hover:text-white transition-colors"
-              >
+              </a>
+              <a href="/#platforms" className="block text-gray-400 hover:text-white transition-colors">
                 Platforms
-              </button>
-              <button 
-                onClick={() => handleScroll('contact')}
-                className="block text-gray-400 hover:text-white transition-colors"
-              >
+              </a>
+              <a href="/partners/" className="block text-gray-400 hover:text-white transition-colors">
+                Partner Program
+              </a>
+              <a href="/#contact" className="block text-gray-400 hover:text-white transition-colors">
                 Contact
-              </button>
+              </a>
             </nav>
           </div>
 
@@ -63,7 +52,7 @@ export function Footer() {
         <div className="border-t border-gray-800 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <p className="text-gray-400 text-sm">
-              © 2026 NICHEmash. All rights reserved.
+              © 2026 NICHEmash, owned by Bluestone Consulting Private Limited. All rights reserved.
             </p>
             <div className="flex space-x-6">
               <a href="#" className="text-gray-400 hover:text-white transition-colors text-sm">
