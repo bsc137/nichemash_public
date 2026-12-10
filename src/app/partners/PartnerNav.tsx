@@ -1,4 +1,4 @@
-import logo from 'figma:asset/658594034cd3ca880dfbfa3440fc783bd9ab3774.png';
+import logo from '../../assets/nichemash-wordmark-white.png';
 import { PARTNER_MAILTO } from './contact';
 
 const NAV_LINKS = [
@@ -12,8 +12,8 @@ export function PartnerNav() {
   return (
     <header className="sticky top-0 z-50 border-b border-white/10 bg-[#0b1d22]/90 backdrop-blur-md">
       <div className="container mx-auto flex h-16 items-center justify-between gap-6 px-6">
-        <a href="/" aria-label="NICHEmash home" className="flex h-7 shrink-0 items-center overflow-hidden">
-          <img src={logo} alt="NICHEmash" className="h-[75px] w-auto max-w-none invert mix-blend-screen" />
+        <a href="/" aria-label="NICHEmash home" className="flex shrink-0 items-center">
+          <img src={logo} alt="NICHEmash" className="h-7 w-auto" />
         </a>
         <nav aria-label="Partner Program sections" className="hidden items-center gap-8 md:flex">
           {NAV_LINKS.map((link) => (

@@ -16,7 +16,7 @@ const HUB = { x: 185, y: 309 };
 
 export const MARKETS: Market[] = [
   { name: 'Singapore', x: 185, y: 309, status: 'live', labelX: 201, labelY: 314, anchor: 'start' },
-  { name: 'Philippines', x: 426, y: 124, status: 'next', labelX: 426, labelY: 154, anchor: 'middle' },
+  { name: 'Philippines', x: 426, y: 124, status: 'open', labelX: 426, labelY: 154, anchor: 'middle' },
   { name: 'Malaysia', x: 156, y: 285, status: 'open', labelX: 142, labelY: 280, anchor: 'end' },
   { name: 'Thailand', x: 139, y: 135, status: 'open', labelX: 139, labelY: 117, anchor: 'middle' },
   { name: 'Vietnam', x: 226, y: 177, status: 'open', labelX: 240, labelY: 182, anchor: 'start' },
@@ -106,10 +106,6 @@ export function RegionNetwork() {
           <li className="flex items-center gap-2">
             <span className="h-2.5 w-2.5 rounded-full bg-[#D4AF37]" />
             Live
-          </li>
-          <li className="flex items-center gap-2">
-            <span className="h-2.5 w-2.5 rounded-full bg-[#5fc4d4]" />
-            Next
           </li>
           <li className="flex items-center gap-2">
             <span className="h-2.5 w-2.5 rounded-full bg-white/55" />

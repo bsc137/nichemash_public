@@ -1,4 +1,4 @@
-import logo from 'figma:asset/658594034cd3ca880dfbfa3440fc783bd9ab3774.png';
+import logo from '../../assets/nichemash-wordmark-white.png';
 
 export function Footer() {
   return (
@@ -10,7 +10,7 @@ export function Footer() {
             <img 
               src={logo} 
               alt="NICHEmash" 
-              className="h-10 mb-4 brightness-0 invert"
+              className="h-10 mb-4"
             />
             <p className="text-gray-400 leading-relaxed">
               Connecting passionate communities with the resources they need.
@@ -40,10 +40,10 @@ export function Footer() {
           <div>
             <h3 className="font-bold text-lg mb-4">Get in Touch</h3>
             <a 
-              href="mailto:hello@nichemash.com"
+              href="mailto:info@nichemash.com"
               className="text-gray-400 hover:text-white transition-colors"
             >
-              hello@nichemash.com
+              info@nichemash.com
             </a>
           </div>
         </div>
