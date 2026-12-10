@@ -5,8 +5,8 @@ import { useInView } from '../components/hooks/useInView';
 const PROOF_POINTS = [
   {
     icon: ShieldCheck,
-    title: 'Proven in production',
-    text: 'Every feature runs on our own live sites before it reaches yours.',
+    title: 'The platform we use ourselves',
+    text: 'We run our own Singapore directory on this platform, and partners use the same one.',
   },
   {
     icon: Layers,
@@ -15,8 +15,8 @@ const PROOF_POINTS = [
   },
   {
     icon: BookOpen,
-    title: 'Our playbook is yours',
-    text: 'What we learn launching and growing our own sites goes straight into your onboarding.',
+    title: 'We share what we learn',
+    text: 'What we learn running our own directory is part of how we onboard you.',
   },
 ];
 
@@ -37,9 +37,9 @@ export function OwnerOperated() {
             <p className="text-sm font-semibold uppercase tracking-widest text-[#1A5F6E]">Who you partner with</p>
             <h2 className="mt-3 text-3xl font-bold text-gray-900 md:text-5xl">Built and run by its owner.</h2>
             <p className="mt-6 text-lg leading-relaxed text-gray-700">
-              NICHEmash is developed and owned by Bluestone Consulting Private Limited in Singapore. We run our
-              own directory sites in Singapore on exactly the platform you will license. You are not buying a
-              prototype; you are joining a business that already works.
+              NICHEmash is developed and owned by Blue Stern Consulting Pte. Ltd. in Singapore. We run our
+              own directory there on the same platform you would license. You build the business in your
+              country, on a product we use ourselves.
             </p>
           </div>
           <div className="mt-14 grid gap-8 md:grid-cols-3">

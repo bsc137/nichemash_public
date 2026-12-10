@@ -18,8 +18,8 @@ const POINTS = [
   },
   {
     icon: Wallet,
-    title: 'Suppliers become paying customers',
-    text: 'Once a directory sends them customers, suppliers pay to be listed and promoted. That revenue is yours.',
+    title: 'Suppliers pay to be listed',
+    text: 'The offer is straightforward: a supplier pays to be listed and promoted. You set the price, and you keep what they pay.',
   },
 ];
 
@@ -83,7 +83,7 @@ export function Opportunity() {
             </div>
             <p className="mt-6 text-center text-sm text-gray-600">
               <span className="font-bold text-[#1A5F6E]">6 niches × 4 cities = 24 directory sites.</span>{' '}
-              Each one earns from the suppliers it brings customers to.
+              Each one is a directory you could launch for local suppliers.
             </p>
           </div>
         </motion.div>

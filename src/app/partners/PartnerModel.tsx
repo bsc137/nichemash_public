@@ -8,7 +8,7 @@ const WE_PROVIDE = [
   'Connecting and running your web addresses',
   'Supplier data collection and content tools',
   "Your country's map: cities, regions and neighbourhoods",
-  'Onboarding, training and the playbook from our own sites',
+  'Onboarding and training',
 ];
 
 const YOU_RUN = [
@@ -41,7 +41,7 @@ export function PartnerModel() {
             <p className="text-sm font-semibold uppercase tracking-widest text-[#D4AF37]">The model</p>
             <p className="mt-6 text-7xl font-bold text-[#D4AF37] md:text-8xl">100%</p>
             <h2 className="mt-4 text-3xl font-bold md:text-4xl">
-              of the revenue from your suppliers stays with you.
+              of what your suppliers pay stays with you.
             </h2>
             <p className="mt-6 text-lg text-white/80">
               One exclusive annual licence for your country. No revenue share and no commission on what your

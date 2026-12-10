@@ -20,7 +20,7 @@ export function About() {
           
           <div className="space-y-6 text-lg text-gray-700 leading-relaxed">
             <p>
-              NICHEmash builds specialized online platforms designed for passionate communities.
+              Search is built for everyone, so a niche community rarely has a home of its own.
             </p>
             
             <p>
@@ -29,8 +29,7 @@ export function About() {
             </p>
             
             <p>
-              NICHEmash solves this by bringing suppliers, services, and resources together 
-              into focused platforms designed specifically for each community.
+              NICHEmash solves this with a directory made only for that community, in the city where its people search.
             </p>
           </div>
 

@@ -22,7 +22,7 @@ export function PartnerTeaser() {
               <h2 className="mt-3 text-3xl font-bold md:text-4xl">Bring NICHEmash to your country.</h2>
               <p className="mt-4 max-w-2xl text-lg text-white/80">
                 We license NICHEmash exclusively, one partner per country. You run the sites as your own business
-                and keep 100% of the revenue.
+                and keep what your suppliers pay you.
               </p>
             </div>
             <a

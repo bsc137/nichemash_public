@@ -5,7 +5,7 @@ import { PARTNER_MAILTO } from './contact';
 
 const HERO_FACTS = [
   { value: '1', label: 'partner per country' },
-  { value: '100%', label: 'of supplier revenue is yours' },
+  { value: '100%', label: 'of what suppliers pay is yours' },
   { value: '0', label: 'developers needed' },
 ];
 
@@ -34,8 +34,8 @@ export function PartnerHero() {
             Bring NICHEmash to <span className="text-[#D4AF37]">your country.</span>
           </h1>
           <p className="mt-6 max-w-xl text-lg text-white/80 md:text-xl">
-            License a proven platform for niche, city-focused supplier directories. Run it as your own
-            business, exclusively in your country, and keep 100% of the revenue.
+            License the NICHEmash platform for niche, city-focused supplier directories. Run it as your own
+            business, exclusively in your country, and keep what your suppliers pay you.
           </p>
           <div className="mt-10 flex flex-col gap-4 sm:flex-row">
             <a

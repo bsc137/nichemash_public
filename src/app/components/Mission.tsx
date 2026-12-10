@@ -25,8 +25,7 @@ export function Mission() {
               </p>
               
               <p>
-                We believe every community deserves a clear and accessible place where people 
-                can explore suppliers, services, and resources related to their interests.
+                We believe every community deserves a site that shows who is nearby and what they offer, without the noise of a general search.
               </p>
               
               <p>

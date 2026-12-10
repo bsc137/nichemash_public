@@ -48,7 +48,7 @@ export function Hero() {
               NICHEmash builds focused discovery platforms for passionate communities.
             </p>
             <p className="text-lg md:text-xl text-gray-600">
-              We bring together suppliers, services, and resources for niche interests so people can easily find everything they need.
+              Each platform covers a single niche in a single city.
             </p>
           </motion.div>
         </div>

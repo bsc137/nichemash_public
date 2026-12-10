@@ -13,7 +13,7 @@ const QUESTIONS = [
     a: 'Yes. We license each country to one partner only, and your licence covers the whole country.',
   },
   {
-    q: 'Who owns the supplier relationships and the revenue?',
+    q: 'Who owns the supplier relationships, and who keeps what they pay?',
     a: 'You do. You sign up your suppliers, set your own prices, bill them under your own company and keep 100% of what they pay.',
   },
   {

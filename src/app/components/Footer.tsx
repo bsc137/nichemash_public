@@ -13,7 +13,7 @@ export function Footer() {
               className="h-10 mb-4"
             />
             <p className="text-gray-400 leading-relaxed">
-              Connecting passionate communities with the resources they need.
+              City directories for niche communities.
             </p>
           </div>
 
@@ -50,19 +50,9 @@ export function Footer() {
 
         {/* Divider */}
         <div className="border-t border-gray-800 pt-8">
-          <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
-            <p className="text-gray-400 text-sm">
-              © 2026 NICHEmash, owned by Bluestone Consulting Private Limited. All rights reserved.
-            </p>
-            <div className="flex space-x-6">
-              <a href="#" className="text-gray-400 hover:text-white transition-colors text-sm">
-                Privacy Policy
-              </a>
-              <a href="#" className="text-gray-400 hover:text-white transition-colors text-sm">
-                Terms of Service
-              </a>
-            </div>
-          </div>
+          <p className="text-center text-sm text-gray-400 md:text-left">
+            © 2026 NICHEmash, owned by Blue Stern Consulting Pte. Ltd., Singapore (UEN 202331506H). All rights reserved.
+          </p>
         </div>
       </div>
     </footer>
